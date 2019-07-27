@@ -4,7 +4,7 @@ Today is the final day of adding new features to the app. At end of play we won'
 ### 0930 Stand-up
 **Decided on the morning's job tickets in order to maximise the final day:**
 
-_**Alasdair**_ - Finish off calendar, research push notifications and conditional page loading
+_**Max & Alasdair**_ - Finish off calendar, research push notifications and conditional page loading
 
 _**Ayelisha & Hannah**_- Research lifecycle methods and implement async storage
 ***
@@ -25,7 +25,7 @@ Calendar is pulling through but a couple of tweaks need to be made to add a bit 
 
 _**Hannah & Ayelisha**_ - Getting state to update with values from local storage and represented in the transcript.
 
-_**Alasdair & Max**_- Formatting calendar event dates and refactor code
+_**Max & Alasdair**_- Formatting calendar event dates and refactor code
 
 ### Retro
 By the end of the day we had all features displaying on the homepage and are able to save user settings to local storage.
