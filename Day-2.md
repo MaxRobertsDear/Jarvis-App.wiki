@@ -6,7 +6,7 @@ Consisted of assessing our priorities, quickly decided on:
 
 - Hannah & Ayelisha: _Set up continuous integration/continuous deployment_ 
 
-- Alasdair & Max: _Set up Jest and/or Enzyme + test coverage_ 
+- Max & Alasdair: _Set up Jest and/or Enzyme + test coverage_ 
 
 #### Outcome
 
