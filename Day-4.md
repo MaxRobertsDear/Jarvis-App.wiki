@@ -21,7 +21,7 @@ We discussed a rough plan for the rest of projects to put the outstanding featur
 **Plan for the morning**
 We decided to remain in our current pairs for the refactor process:
 * Hannah & Ayelisha: Refactor weather logic into a component
-* Alasdair & Max: Refactor location logic into a component 
+* Max & Alasdair: Refactor location logic into a component 
 
 **Outcome**
 As anticipated the refactor was quite a large task but by the afternoon the location logic was extracted out into a separate component which was great. 
@@ -38,7 +38,7 @@ The weather component was proving difficult as we were now faced with passing st
 
 **Plan for the afternoon**
 * Hannah & Ayelisha: Continue working on getting the weather report to work now that the weather is a separate component
-* Alasdair & Max: Start working on implementing tests for the location component
+* Max & Alasdair: Start working on implementing tests for the location component
 
 **Outcome**
 * The difficulties with passing data from the weather component led us to rethink the structure of the component, which has now been simplified. After speaking to another cohort member we moved all state to the main app and pass this in as props to the weather component and we feel like we are moving in the right direction.
