@@ -4,7 +4,7 @@ Our aim today is to link local storage to our app so we have the ability to save
 
 For the morning, the tasks will be as follows:
 
-**Alasdair:** Continue work on calendar.
+**Alasdair & Max:** Continue work on calendar.
 
 **Ayelisha & Hannah:** Understand and implement local storage.
 
@@ -18,7 +18,7 @@ We have separated the Home and Settings screen into separate files in order to p
 
 [Expo docs on async storage.](https://docs.expo.io/versions/latest/react-native/asyncstorage/)
 
-**Alasdair:** Passing object from child to parent was difficult, specifically getting the assets of an object into the parent. This was resolved by using a conditional check, which checks that the object exists before rendering:
+**Alasdair & Max:** Passing object from child to parent was difficult, specifically getting the assets of an object into the parent. This was resolved by using a conditional check, which checks that the object exists before rendering:
 
 `${this.state.eventDetails && this.state.eventDetails.eventTitle}`.
 
