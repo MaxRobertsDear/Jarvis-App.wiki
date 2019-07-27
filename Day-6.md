@@ -2,7 +2,7 @@
 
 Decided on the morning's job tickets: 
 
-**Alasdair** - _finish traveltime component so it can be interpolated into app.js script_ 
+**Max & Alasdair** - _finish traveltime component so it can be interpolated into app.js script_ 
 
 The difficulty with this task was the passing of data from child up to parent component. It was solved by binding a new function to the App.js state, and passing a prop to it from via that method as a callback when setting the required data to state in the child component. This was achieved before lunch.
 
@@ -29,7 +29,7 @@ MERGE TO DEVELOP
 
 Led to the following pm jobs:
 
-**Alasdair** - _Build calendar component capable of pulling local calendar IDs_  
+**Max & Alasdair** - _Build calendar component capable of pulling local calendar IDs_  
 
 Calendar component built and currently capable of pulling all calendar data and isolating IDs.
 
